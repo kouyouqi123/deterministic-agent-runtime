@@ -4,10 +4,10 @@ Verifies that all state models, actions, goals, and traces
 are correctly typed and behave as expected.
 """
 
-from core.models.state import WorldState, AgentState, Position
 from core.models.actions import Action, ActionResult, ActionType
 from core.models.goals import Goal, GoalStatus
-from core.models.traces import DecisionTrace, DecisionReason
+from core.models.state import AgentState, Position, WorldState
+from core.models.traces import DecisionReason, DecisionTrace
 
 
 class TestPosition:

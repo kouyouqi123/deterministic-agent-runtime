@@ -10,12 +10,12 @@ See ADR-001 and AGENTS.md.
 
 from __future__ import annotations
 
+from collections.abc import Callable
 from dataclasses import dataclass
-from typing import Callable
 
-from core.models.state import AgentState, WorldState, Position
+from core.events.bus import Event, EventBus, EventType
 from core.models.actions import Action, ActionType
-from core.events.bus import EventBus, Event, EventType
+from core.models.state import AgentState, WorldState
 
 
 @dataclass(frozen=True)

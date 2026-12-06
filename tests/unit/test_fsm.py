@@ -1,7 +1,7 @@
 """Agent FSM tests."""
 
-from core.models.state import AgentState, WorldState, Position
 from core.models.actions import ActionType
+from core.models.state import AgentState, Position, WorldState
 from policies.fsm.agent_fsm import AgentFSM, AgentMode
 
 

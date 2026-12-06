@@ -2,14 +2,14 @@
 
 from __future__ import annotations
 
-from enum import Enum
+from enum import StrEnum
 
 from pydantic import BaseModel, Field
 
 from core.models.state import Position
 
 
-class ActionType(str, Enum):
+class ActionType(StrEnum):
     """Available agent actions."""
 
     MOVE = "move"

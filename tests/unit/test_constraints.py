@@ -1,16 +1,15 @@
 """Constraint engine tests."""
 
-from core.events.bus import EventBus, EventType
 from core.constraints.engine import (
-    ConstraintEngine,
     alive_constraint,
-    energy_constraint,
     bounds_constraint,
-    obstacle_constraint,
     create_default_engine,
+    energy_constraint,
+    obstacle_constraint,
 )
-from core.models.state import AgentState, WorldState, Position
+from core.events.bus import EventBus, EventType
 from core.models.actions import Action, ActionType
+from core.models.state import AgentState, Position, WorldState
 
 
 def make_world(tick: int = 0) -> WorldState:

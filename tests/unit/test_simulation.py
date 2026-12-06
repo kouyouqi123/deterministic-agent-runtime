@@ -1,9 +1,9 @@
 """Grid simulation tests."""
 
+from adapters.simulation.grid import GridSimulation, SimulationConfig
 from core.events.bus import EventBus
 from core.models.actions import Action, ActionType
 from core.models.state import Position
-from adapters.simulation.grid import GridSimulation, SimulationConfig
 
 
 class TestGridSimulation:

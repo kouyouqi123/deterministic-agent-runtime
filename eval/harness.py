@@ -9,14 +9,11 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from core.events.bus import EventBus, EventType
-from core.constraints.engine import create_default_engine
-from core.runtime.loop import RuntimeLoop
 from adapters.simulation.grid import GridSimulation, SimulationConfig
+from core.constraints.engine import create_default_engine
+from core.events.bus import EventBus, EventType
+from core.runtime.loop import RuntimeLoop
 from policies.fsm.agent_fsm import AgentFSM
-from replay.trace_log import TraceLog
-
-from pathlib import Path
 
 
 @dataclass

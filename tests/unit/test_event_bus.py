@@ -1,6 +1,6 @@
 """Event bus tests."""
 
-from core.events.bus import EventBus, Event, EventType
+from core.events.bus import Event, EventBus, EventType
 
 
 class TestEventBus:

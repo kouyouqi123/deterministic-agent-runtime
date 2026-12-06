@@ -1,7 +1,7 @@
 """Replay and trace log tests."""
 
-from pathlib import Path
 import tempfile
+from pathlib import Path
 
 from core.models.actions import Action, ActionType
 from core.models.traces import DecisionTrace

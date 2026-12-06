@@ -1,6 +1,6 @@
 """Evaluation harness integration tests."""
 
-from eval.harness import run_scenario, run_eval
+from eval.harness import run_eval, run_scenario
 
 
 class TestEvalHarness:
